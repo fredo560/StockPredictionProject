@@ -232,3 +232,4 @@ Date,Ticker,Last_Close,Predicted_Next_Close,Predicted_Change_$,Predicted_Change_
 2026-12-30,AMZN,273.29,272.58,-0.71,-0.26
 2026-12-31,AMZN,274.48,275.73,1.25,0.46
 2027-01-01,AMZN,271.66,272.41,0.75,0.28
+2027-01-01,AMZN,271.66,271.5,-0.16,-0.06
